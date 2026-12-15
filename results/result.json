@@ -1,0 +1,16 @@
+{
+ "name": "cls_efficientnetv2",
+ "group": "CLS",
+ "stage": "S-train",
+ "verdict": "pass",
+ "reason": "converged",
+ "metric": "top1",
+ "value": 0.9451,
+ "chance": 0.0278,
+ "first10_loss": 1.44301,
+ "last10_loss": 0.04757,
+ "gpu_h": 0.026,
+ "gpu": "1",
+ "date": "2026-12-14 10:18",
+ "notes": "ImageNet-pretrained, fine-tuned 5 epochs at 112 px (adapted)"
+}
